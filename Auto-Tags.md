@@ -1,5 +1,3 @@
-# AutoTags
-
 AutoTags are tags, that are automaticelly applied to maps based on specific conditions. In the most recent version 
 the following AutoTags are available:
 
