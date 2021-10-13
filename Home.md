@@ -1,4 +1,4 @@
-# TraXile Wiki
+# Welcome to Traxile!
 
 For a good start, visit the following pages:
 
