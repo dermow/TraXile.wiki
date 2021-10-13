@@ -1,6 +1,8 @@
+# Description 
 AutoTags are tags, that are automaticelly applied to maps based on specific conditions. In the most recent version 
 the following AutoTags are available:
 
+# Tag List
 | Tag ID | Description |
 | ----------- | ----------- |
 | blight | Added when there is a Blight encounter in the current map |
