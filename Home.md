@@ -2,5 +2,5 @@
 
 For a good start, visit the following pages:
 
-* [[Install TraXile|Installation]]
-* [[UpdateTraXile|Update]]
+* [[How to install TraXile|Installation]]
+* [[How to update TraXile|Update]]
