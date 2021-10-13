@@ -1,4 +1,4 @@
-# Welcome to Traxile!
+# Welcome to TraXile!
 
 For a good start, visit the following pages:
 
