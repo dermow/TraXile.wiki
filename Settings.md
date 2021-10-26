@@ -25,7 +25,6 @@ _Advanced actions - use with caution_
 ![](https://i.imgur.com/ov5yblF.png)
 | setting | description
 | ----------- | ----------- |
-| Reset statistics DB | Set all stats to 0 | 
 | Reload logfile | Reload the logfile and re-calculate statistics |
 | Change logfile and reaload | Reload with a new logfile path |
 | Full reset - start fresh | 'New league mode' - reset all statistics, clear history log and start a new database. Highly recommendet to do a backup before |
