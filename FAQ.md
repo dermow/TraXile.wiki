@@ -17,3 +17,6 @@ A: No. At the moment it is only tested with the english version of Path of Exile
 ### Q: Are the statistics 100% accurate?
 A: No. There are some situations where small calculation errors can appear. Best example is the calculation of Conqueror Tried/Killed stats. 
 Some times the final dialouge lines are not included in the logfile. But I try to make all stats as accurate as possible.
+
+### Q: Windows is warning about "Unkown manufacturer" 
+A: I am developing this tool as hobby project. As I am not making profit out of it, I am not using a Code signing certificate for it. 
