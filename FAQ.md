@@ -20,3 +20,6 @@ Some times the final dialouge lines are not included in the logfile. But I try t
 
 ### Q: Windows is warning about "Unkown manufacturer" 
 A: I am developing this tool as hobby project. As I am not making profit out of it, I am not using a Code signing certificate for it. 
+
+### Q: One of my Boss statitics is not correct
+A: This can happen if you are farming this boss and you got 2x the same instance in a row, this is rare but can happen - TraXile is not able to split these two fights then. Other possible problem is when you are doing the fights in someone elses instance and you are missing the dialouges.
