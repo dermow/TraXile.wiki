@@ -24,5 +24,8 @@ A: I am developing this tool as hobby project. As I am not making profit out of 
 ### Q: One of my Boss statitics is not correct
 A: This can happen if you are farming this boss and you got 2x the same instance in a row, this is rare but can happen - TraXile is not able to split these two fights then. Other possible problem is when you are doing the fights in someone elses instance and you are missing the dialouges.
 
-### Q: My map run appears als two in activity log
+### Q: My map run appears as two in activity log
 A: Most usually this happens if a game crash or restart appeared whithin your activity. The activity is then finished and started again, to track the time in a most accurate way.
+
+### Q: I opened TraXile but my most recent activity is not shown in list
+A: TraXile finishes the most activity types when another one is started. So the most recent activity should appear, if you start a new one.
