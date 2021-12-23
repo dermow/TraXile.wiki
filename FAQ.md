@@ -39,3 +39,8 @@ A: Most usually this happens if a game crash or restart appeared whithin your ac
 A: TraXile finishes the most activity types when another one is started. So the most recent activity should appear, if you start a new one.
 
 ***
+
+### Q: Some of my statistics in bossing tabs are too low or even zero
+A: Make sure, dialogues as text are enabled in game settings. Most of the bossing statistics are based on dialogues.
+
+***
