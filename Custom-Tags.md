@@ -1,3 +1,5 @@
+## Description
+
 You can add own tags to TraXile. These tags can then be assigned to activities in different ways:
 
 1. manually in the UI
